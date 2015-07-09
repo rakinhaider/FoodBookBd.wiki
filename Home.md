@@ -1,0 +1,3 @@
+# Welcome to the FoodBookBd wiki!
+
+**FoodbookBD** is a working prototype of an app which is dedicated to the foodies of bangladesh. This app gathers all the information a food lover needs. It can show someone all the nearest restaurants and directions to those restaurants in google map. One can use it to search restaurants based on their names and available foods in them. Also one can take a look at the details of each restaurants, their opening and closing times, menus, reviews recieved from there customers and so on. Our app provide the user an easy way to share their opinion about some restaurants using our review and rating section.
